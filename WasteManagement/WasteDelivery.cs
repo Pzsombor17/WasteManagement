@@ -64,6 +64,6 @@ public class WasteDelivery
         {
             return 0;
         }
-        return WeightKg * PricePerKg();
+        return (WeightKg - FreeLimitKg) * PricePerKg();
     }
 }
