@@ -6,8 +6,4 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\WasteManagement.Tests\WasteManagement.Tests.csproj" />
-  </ItemGroup>
-
 </Project>
