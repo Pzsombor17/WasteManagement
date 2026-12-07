@@ -22,7 +22,7 @@ public class RecyclingCenter
         {
             return false;
         }
-        if (TotalWeight(delivery.HouseholdId) + delivery.WeightKg >= YearlyLimitKg)
+        if (TotalWeight(delivery.HouseholdId) + delivery.WeightKg > YearlyLimitKg)
         {
             return false;
         }
